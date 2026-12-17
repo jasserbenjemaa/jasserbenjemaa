@@ -35,12 +35,4 @@ DevOps:       Docker
 
 
 
-### 🚀 Key Projects
-
-- 🤖 **Intelligent API Connector** – Built a LangGraph-powered agent that detects and fixes parameter mismatches between microservices  
-
----
-
-
-
 <p align="center"><em>“Code should solve problems and open doors.”</em></p>
