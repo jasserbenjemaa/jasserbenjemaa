@@ -17,7 +17,7 @@
 
 - 🤖 **LLM-Powered Backends** — Gemini  • LangChain • LangGraph
 - 🔌 **Backend & API Engineering** — Flask • Supabase 
-- 🖥️ **Systems & Virtualization** — Docker • Kubernetes
+- 🖥️ **Systems & Virtualization** — Docker 
 
 ---
 
@@ -28,7 +28,7 @@ Languages:    Python, JavaScript, TypeScript, SQL
 Frontend:     React.js, Next.js, Tailwind CSS 
 Backend:      Flask, Supabase  
 AI/ML:        Gemini, LangChain, LangGraph  
-DevOps:       Docker, Kubernetes
+DevOps:       Docker
 ```
 
 ---
