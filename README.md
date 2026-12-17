@@ -16,7 +16,7 @@
 ### 🧠 What I Do
 
 - 🤖 **LLM-Powered Backends** — Gemini  • LangChain • LangGraph
-- 🔌 **Backend & API Engineering** — Flask • Supabase 
+- 🔌 **Backend & API Engineering** — FastApi • Supabase 
 - 🖥️ **Systems & Virtualization** — Docker 
 
 ---
@@ -26,7 +26,7 @@
 ```ts
 Languages:    Python, JavaScript, TypeScript, SQL 
 Frontend:     React.js, Next.js, Tailwind CSS 
-Backend:      Flask, Supabase  
+Backend:      FastApi, Supabase  
 AI/ML:        Gemini, LangChain, LangGraph  
 DevOps:       Docker
 ```
